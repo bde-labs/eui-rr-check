@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "eui-rr-check"
+version = "0.1.0"
+description = "Check one saved EUI48 or EUI64 line for six or eight hyphen-separated hex fields."
+requires-python = ">=3.9"
+license = "MIT"
+keywords = ["dns", "eui48", "eui64", "rdata", "rfc7043", "hyphen", "checker", "offline"]
+
+[project.urls]
+Homepage = "https://github.com/bde-labs/eui-rr-check"
+Issues = "https://github.com/bde-labs/eui-rr-check/issues"
+
+[project.scripts]
+eui-rr-check = "eui_rr_check.cli:main"
+
+[tool.setuptools]
+packages = ["eui_rr_check"]
